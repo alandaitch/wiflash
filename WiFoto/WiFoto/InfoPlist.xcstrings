@@ -1,0 +1,46 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiflash uses the camera to read the network name and password written on paper."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiflash usa la cámara para leer la red y la contraseña escritas en un papel."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Wiflash usa a câmera para ler a rede e a senha escritas no papel."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiflash utilise l’appareil photo pour lire le réseau et le mot de passe écrits sur papier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiflash nutzt die Kamera, um Netzwerkname und Passwort auf einem Zettel zu lesen."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiflash usa la fotocamera per leggere la rete e la password scritte su un foglio."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

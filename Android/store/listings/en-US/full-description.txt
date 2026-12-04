@@ -1,0 +1,22 @@
+Someone gave you a note with the Wi-Fi name and password? Point your camera at it. Wiflash reads it and connects your phone.
+
+HOW IT WORKS
+• Open the app. The camera is ready.
+• Point at the note. Wiflash finds the network and the password while you aim.
+• Tap Connect. Android asks you to save the network, and you're online.
+• Prefer a photo? Tap the shutter, check the details and connect.
+
+MADE FOR REAL NOTES
+• Reads handwritten and printed notes.
+• Understands labels like "Wi-Fi:", "Network:", "SSID:", "Password:" or "Key:" in several languages, and notes without labels.
+• Fix any detail before you connect.
+
+PRIVATE BY DESIGN
+• Everything happens on your phone. Nothing is uploaded.
+• The app has no internet permission.
+• Photos are never saved.
+
+SMARTER ON SUPPORTED PHONES
+On phones with Gemini Nano, Google's on-device AI, Wiflash uses it to read difficult handwriting. On other phones, it reads with built-in rules and asks you to double-check.
+
+Requires Android 11 or later and a rear camera.

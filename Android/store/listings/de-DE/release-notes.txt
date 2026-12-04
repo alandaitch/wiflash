@@ -1,0 +1,1 @@
+Findet das Netzwerk auch, wenn der Name auf dem Zettel andere Groß- und Kleinschreibung, Akzente oder Leerzeichen hat (z. B. verbindet „casa perez“ mit „CasaPerez“). Dafür fragt Wiflash beim Tippen auf Verbinden einmal nach dem Standortzugriff: Android verlangt ihn, um WLAN-Netzwerke in der Nähe zu sehen. Dein Standort wird nie gespeichert und verlässt nie dein Telefon.

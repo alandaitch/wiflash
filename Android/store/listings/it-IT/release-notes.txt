@@ -1,0 +1,1 @@
+Trova la rete anche se il nome sul foglio ha maiuscole, accenti o spazi diversi (per esempio "casa perez" si collega a "CasaPerez"). Per farlo, quando tocchi Connetti Wiflash chiede una volta l'accesso alla posizione: Android lo richiede per vedere le reti Wi-Fi vicine. La tua posizione non viene mai salvata e non lascia mai il telefono.

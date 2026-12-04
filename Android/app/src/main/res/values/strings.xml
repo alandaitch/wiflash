@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la app. Cambialo solo acá. -->
+    <string name="app_name" translatable="false">Wiflash</string>
+
+    <string name="hint_aim">Point at the paper with the network and password</string>
+    <string name="reading">Reading…</string>
+    <string name="found_network">Found a network</string>
+    <string name="no_password">No password</string>
+    <string name="connect">Connect</string>
+    <string name="retake">Another photo</string>
+    <string name="field_network">Network</string>
+    <string name="field_password">Password</string>
+    <string name="connected_to">Connected to %1$s</string>
+    <string name="connected_hint">You can leave the app now.</string>
+    <string name="scan_another">Scan another network</string>
+    <string name="take_photo">Take photo</string>
+    <string name="camera_needed">%1$s needs the camera to read the paper.</string>
+    <string name="allow_camera">Allow camera</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="not_found">I couldn\'t find the network. Move closer to the paper or type it in.</string>
+    <string name="photo_failed">Couldn\'t take the photo. Try again.</string>
+    <string name="camera_unavailable">Couldn\'t open the camera. Close other camera apps and try again.</string>
+    <string name="error_cancelled">You cancelled the connection.</string>
+    <string name="error_password_length">The password must have 8 to 63 characters. Check it.</string>
+    <string name="error_password_characters">The password has characters Wi-Fi doesn\'t accept, like ñ or accents. Check it.</string>
+    <string name="error_network_name">The network name is too long. Check it.</string>
+    <string name="error_wifi_off">Turn on Wi-Fi and tap Connect again.</string>
+    <string name="error_not_saved">Couldn\'t save the network. Try again.</string>
+    <string name="error_not_joined">Couldn\'t connect. Check the network and password.</string>
+    <string name="error_saved_not_joined">This network was already saved, but the phone didn\'t connect. Pick it in Wi-Fi settings.</string>
+    <string name="error_unsupported">This phone doesn\'t let apps add Wi-Fi networks.</string>
+    <string name="open_wifi_settings">Open Wi-Fi settings</string>
+    <string name="engine_ai">Read with Gemini Nano, offline</string>
+    <string name="engine_basic">Read without AI. Double-check the details.</string>
+    <string name="ai_chip_download">Download on-device AI to read better</string>
+    <string name="ai_chip_downloading">On-device AI is downloading</string>
+    <string name="ai_review_link">How to turn on on-device AI</string>
+    <string name="ai_download_title">Download Gemini Nano</string>
+    <string name="ai_download_body">%1$s reads handwriting better with Gemini Nano, the AI built into your phone. Everything stays on your phone.</string>
+    <string name="ai_download_note">The download needs internet only once. Meanwhile, %1$s reads without AI.</string>
+    <string name="ai_download_button">Download</string>
+    <string name="ai_download_progress">Downloading… %1$d%%</string>
+    <string name="ai_download_starting">Starting download…</string>
+    <string name="ai_download_failed">The download failed. Check your internet connection and try again.</string>
+    <string name="ai_downloading_title">Gemini Nano is downloading</string>
+    <string name="ai_downloading_body">Keep the phone online and charging. Meanwhile, %1$s reads without AI.</string>
+    <string name="ai_ready_title">Gemini Nano is ready</string>
+    <string name="ai_ready_body">%1$s now reads with AI, offline.</string>
+    <string name="got_it">Got it</string>
+    <string name="not_now">Not now</string>
+    <string name="ambiguous_hint">Check the highlighted characters (0/O, 1/l/I, 5/S, 8/B, 2/Z). They are easy to mix up.</string>
+    <string name="error_not_joined_ambiguous">Couldn\'t connect. Check the password, especially the highlighted characters (0/O, 1/l/I, 5/S, 8/B, 2/Z).</string>
+    <string name="reader_not_ready">The text reader isn\'t ready yet. Connect to the internet once, or wait a few minutes and try again.</string>
+</resources>

@@ -1,0 +1,22 @@
+Ti hanno dato un foglio con il nome del Wi-Fi e la password? Inquadralo con la fotocamera. Wiflash lo legge e connette il telefono.
+
+COME FUNZIONA
+• Apri l'app. La fotocamera è già pronta.
+• Inquadra il foglio. Wiflash trova la rete e la password mentre inquadri.
+• Tocca Connetti. Android ti chiede di salvare la rete ed è fatta.
+• Preferisci una foto? Tocca il pulsante di scatto, controlla i dati e connettiti.
+
+PENSATA PER FOGLI VERI
+• Legge appunti scritti a mano e stampati.
+• Capisce etichette come "Rete:", "Wi-Fi:", "SSID:", "Password:" o "Chiave:" in diverse lingue, e anche appunti senza etichette.
+• Correggi qualsiasi dato prima di connetterti.
+
+PRIVACY PER SCELTA
+• Tutto avviene sul telefono. Non viene caricato nulla.
+• L'app non ha il permesso di accesso a internet.
+• Le foto non vengono mai salvate.
+
+PIÙ INTELLIGENTE SUI TELEFONI COMPATIBILI
+Sui telefoni con Gemini Nano, l'IA di Google che funziona sul dispositivo, Wiflash la usa per leggere le grafie difficili. Sugli altri telefoni legge con regole proprie e ti chiede di controllare i dati.
+
+Richiede Android 11 o versioni successive e una fotocamera posteriore.

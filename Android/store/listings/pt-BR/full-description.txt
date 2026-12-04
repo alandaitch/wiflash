@@ -1,0 +1,22 @@
+Recebeu um papel com o nome do Wi-Fi e a senha? Aponte a câmera. O Wiflash lê e conecta o seu telefone.
+
+COMO FUNCIONA
+• Abra o app. A câmera já está pronta.
+• Aponte para o papel. O Wiflash encontra a rede e a senha enquanto você aponta.
+• Toque em Conectar. O Android pede para salvar a rede e pronto.
+• Prefere uma foto? Toque no botão, confira os dados e conecte-se.
+
+FEITO PARA PAPÉIS DE VERDADE
+• Lê anotações escritas à mão e impressas.
+• Entende rótulos como "Rede:", "Wi-Fi:", "SSID:", "Senha:" ou "Password:" em vários idiomas, e também anotações sem rótulos.
+• Corrija qualquer dado antes de conectar.
+
+PRIVADO POR PADRÃO
+• Tudo acontece no seu telefone. Nada é enviado.
+• O app não tem permissão de internet.
+• As fotos nunca são salvas.
+
+MAIS INTELIGENTE EM TELEFONES COMPATÍVEIS
+Em telefones com Gemini Nano, a IA do Google que roda no aparelho, o Wiflash usa essa IA para ler letras difíceis. Nos outros telefones, ele lê com regras próprias e pede para você conferir os dados.
+
+Requer Android 11 ou superior e câmera traseira.

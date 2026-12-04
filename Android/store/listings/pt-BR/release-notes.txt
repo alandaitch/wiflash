@@ -1,0 +1,1 @@
+Encontra a rede mesmo se o nome no papel tiver maiúsculas, acentos ou espaços diferentes (por exemplo, "casa perez" conecta a "CasaPerez"). Para isso, ao tocar em Conectar, pede uma vez acesso à localização: o Android exige isso para ver as redes Wi-Fi próximas. Sua localização não é salva e não sai do telefone.

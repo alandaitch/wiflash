@@ -1,0 +1,22 @@
+Du hast einen Zettel mit WLAN-Name und Passwort bekommen? Richte die Kamera darauf. Wiflash liest ihn und verbindet dein Telefon.
+
+SO FUNKTIONIERT ES
+• Öffne die App. Die Kamera ist sofort bereit.
+• Richte sie auf den Zettel. Wiflash findet Netzwerk und Passwort, während du zielst.
+• Tippe auf Verbinden. Android fragt, ob das Netzwerk gespeichert werden soll – fertig.
+• Lieber ein Foto? Tippe auf den Auslöser, prüfe die Daten und verbinde dich.
+
+FÜR ECHTE ZETTEL GEMACHT
+• Liest handschriftliche und gedruckte Notizen.
+• Versteht Bezeichnungen wie „WLAN:", „Netzwerk:", „SSID:", „Passwort:" oder „WLAN-Schlüssel:" in mehreren Sprachen und auch Zettel ohne Bezeichnungen.
+• Korrigiere jede Angabe, bevor du dich verbindest.
+
+PRIVAT VON ANFANG AN
+• Alles passiert auf deinem Telefon. Nichts wird hochgeladen.
+• Die App hat keine Internetberechtigung.
+• Fotos werden nie gespeichert.
+
+NOCH SCHLAUER AUF UNTERSTÜTZTEN TELEFONEN
+Auf Telefonen mit Gemini Nano, der KI von Google direkt auf dem Gerät, nutzt Wiflash sie für schwierige Handschriften. Auf anderen Telefonen liest die App mit eigenen Regeln und bittet dich, die Daten zu prüfen.
+
+Erfordert Android 11 oder höher und eine Rückkamera.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Datos de ejemplo. Coinciden con la nota de demo_note.jpg. -->
+<resources>
+    <string name="demo_ssid">Casa_Rossi</string>
+    <string name="demo_password">pizza4stagioni</string>
+</resources>

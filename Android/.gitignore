@@ -1,0 +1,20 @@
+# Gradle y Android Studio
+.gradle/
+build/
+/app/build/
+.idea/
+*.iml
+.kotlin/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Clave de subida. Nunca la subas a git.
+keystore/
+keystore.properties
+*.jks
+*.keystore
+
+# macOS
+.DS_Store

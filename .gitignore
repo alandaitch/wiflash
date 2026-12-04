@@ -1,0 +1,30 @@
+# Firma y secretos. Nunca subir.
+keystore/
+*.jks
+*.keystore
+keystore.properties
+local.properties
+*.p12
+*.mobileprovision
+*.pem
+.env
+.env.*
+
+# Builds y artefactos
+build/
+.gradle/
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+*.ipa
+*.xcarchive/
+DerivedData/
+xcuserdata/
+
+# macOS
+.DS_Store

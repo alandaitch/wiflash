@@ -1,0 +1,22 @@
+On vous a donné un papier avec le nom du Wi-Fi et le mot de passe ? Visez-le avec l'appareil photo. Wiflash le lit et connecte votre téléphone.
+
+COMMENT ÇA MARCHE
+• Ouvrez l'app. L'appareil photo est prêt.
+• Visez le papier. Wiflash trouve le réseau et le mot de passe pendant que vous visez.
+• Touchez Se connecter. Android vous propose d'enregistrer le réseau, et c'est fait.
+• Vous préférez une photo ? Touchez le déclencheur, vérifiez les informations et connectez-vous.
+
+PENSÉ POUR DE VRAIS PAPIERS
+• Lit les notes manuscrites et imprimées.
+• Comprend les libellés comme « Réseau : », « Wi-Fi : », « SSID : », « Mot de passe : » ou « MDP : » dans plusieurs langues, ainsi que les notes sans libellé.
+• Corrigez chaque information avant de vous connecter.
+
+CONFIDENTIEL PAR CONCEPTION
+• Tout se passe sur votre téléphone. Rien n'est envoyé.
+• L'app n'a pas l'autorisation d'accès à internet.
+• Les photos ne sont jamais enregistrées.
+
+PLUS MALIN SUR LES TÉLÉPHONES COMPATIBLES
+Sur les téléphones équipés de Gemini Nano, l'IA de Google intégrée à l'appareil, Wiflash l'utilise pour lire les écritures difficiles. Sur les autres téléphones, il lit avec ses propres règles et vous demande de vérifier.
+
+Nécessite Android 11 ou version ultérieure et un appareil photo arrière.

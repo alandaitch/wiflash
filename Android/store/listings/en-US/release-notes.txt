@@ -1,0 +1,1 @@
+Finds the network even if the name on the paper has different capitals, accents or spaces (for example "casa perez" connects to "CasaPerez"). To do it, Wiflash asks once for location access when you tap Connect: Android requires it to see nearby Wi-Fi networks. Your location is never saved and never leaves your phone.

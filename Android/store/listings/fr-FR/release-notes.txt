@@ -1,0 +1,1 @@
+Trouve le réseau même si le nom sur le papier a d'autres majuscules, accents ou espaces (par exemple « casa perez » se connecte à « CasaPerez »). Pour cela, Wiflash demande une fois l'accès à la position quand vous touchez Se connecter : Android l'exige pour voir les réseaux Wi-Fi à proximité. Votre position n'est jamais enregistrée et ne quitte jamais votre téléphone.
